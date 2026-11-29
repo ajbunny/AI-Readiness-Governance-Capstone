@@ -1,99 +1,149 @@
+
 # Business Questions
 
-## Project Object
-The objective of this project is to evaluate digital infrasture and connectivity gaps across selected countries to identify where digital investment will have the greatest impact. This analysis hopes to 
-help developing nations aware of the gaps they are facing and the most efficent way to eliminate their infrasture/connectivity gaps.
+## Project Objective
 
-## Analysis focal points:
-- Infrastrure availability: whether broadband instrastructure is available
-- Access: Whether households have access to the internet
-- Adoption: Whether available connectivity is actually being used
+The objective of this project is to evaluate digital infrastructure and
+connectivity gaps across countries and develop an evidence-based framework
+to support country-specific digital infrastructure investment decisions.
+
+The project aims to help developing nations identify potential barriers
+to digital connectivity and areas requiring further investigation as
+foundations for broader AI readiness.
 
 ## Stakeholder Problem
-An internation development organization has limited resources for digital development. The goal is to identify
-where investments should ne prioritized and what telecommunications infrasture barries should be addressed.
 
-These focal points will help determine if a country's primary barrier is due to inadequte infrasture or low adaption with existing instrasture 
-# Current Scope
-| UPDATE |
-The current phase focuses exclusively on telecommunications and digital
-infrastructure indicators from the ITU DataHub for 2018-2025.
+Jupiter's Justice, an international development organization, has limited
+resources for digital development. The organization must determine where
+investments should be considered and which infrastructure or adoption
+barriers require further investigation.
 
-Governance, human capital, affordability, and other AI-readiness dimensions
-are outside the scope of the initial analysis and may be incorporated in
-future extensions of the project
---------------------------------------------
-Initial analysis will focus on telecommunications and digital infrasture indicators from the ITU Datahub
+### Central Business Question
+
+Where are the greatest digital infrastructure and connectivity needs,
+and what types of infrastructure or adoption barriers appear to be
+contributing to those gaps?
+
+## Analytical Focal Points
+
+- Foundational infrastructure: Whether populations have access to electricity.
+- Infrastructure availability: Whether broadband network infrastructure exists.
+- Access: Whether households have access to the Internet.
+- Adoption: Whether available connectivity is actually being used.
+
+These focal points help distinguish between limited infrastructure
+availability and low adoption of existing infrastructure.
+
+## Research Scope
+
+The project focuses on digital infrastructure and Internet adoption using
+data from the International Telecommunication Union (ITU) and the World Bank.
+
+Broader dimensions of AI readiness, including governance, human capital,
+and socioeconomic conditions, remain areas for future development.
+Affordability and other household adoption barriers are examined on an
+exploratory basis where data are available.
+
+The analysis does not classify countries as AI-ready or not AI-ready.
 
 ## Core Indicators
 
-The initial analysis will use the following core ITU indicators. 
-1. Individuals using the internet
-2. Households with internet access at home
-3. Population coverage, by mobile network technology
-4. Active mobile-broadband subscriptions
-5. Fixed-broadband subscriptions
+- Access to electricity (% of population)
+- LTE population coverage
+- Households with Internet access at home
+- Individuals using the Internet
+- Active mobile-broadband subscriptions
+- Fixed-broadband subscriptions
 
-Total population will be included as a supporting variable for normalizing
-subscription counts across countries of different population sizes. 
+Supporting variables include total population, country income classification,
+and year.
 
-## Analytical Approach
+## Initial Business Questions
 
-Raw subscription counts will be retained from the ITU data and normalized
-using population data to calculate comparable subscription rates.
-
-## Initial Questions
-| Business Question | ITU Data Needed |
+| Business Question | Relevant Indicators |
 |---|---|
-| Which countries have the largest basic connectivity gaps? | Internet usage %, household internet access, mobile broadband subscriptions, fixed broadband subscriptions |
-| Where does infrastuture exist but adoption remains low? | 4G/5G coveage compared with internet use or broadband subscriptions |
-| Is the issue that infracture doesn't exist or that it's not being used? | Network coverage vs internet usage/ subscriptions |
-| Which countries are most dependent on mobile connectivity? | Mobile broadband vs fixed broadband |
+| Which countries demonstrate the largest connectivity gaps? | Internet usage, household Internet access, broadband subscriptions |
+| Where does infrastructure exist but adoption remains low? | LTE coverage and Internet usage |
+| Do connectivity gaps appear more closely associated with infrastructure availability or adoption? | Network coverage and Internet usage |
+| Which countries rely more heavily on mobile broadband compared with fixed broadband? | Mobile and fixed-broadband subscriptions |
+| How does foundational infrastructure relate to digital connectivity? | Electricity access and Internet usage |
 
-## Decision Questions
+---
 
-The analysis will focus on the following questions:
+## Experiment A — Predictive Modeling
 
-1. Which countries have the largest basic connectivity gaps?
+### Research Question
 
-2. Where does mobile broadband infrastructure exist, but internet adoption
-   remains comparatively low?
+How accurately can selected digital infrastructure indicators predict
+Internet adoption across countries?
 
-3. For countries with connectivity gaps, does the evidence suggest that the
-   primary barrier is infrastructure availability or adoption?
+### Supporting Questions
 
-4. Which countries rely more heavily on mobile broadband compared with fixed
-   broadband connectivity?
+1. Which regression model demonstrates the strongest predictive performance?
+2. Which infrastructure indicators contribute most to model predictions?
+3. How does predictive performance vary across countries and income groups?
+4. What limitations affect the reliability and generalizability of the model?
 
-5. Based on the observed infrastructure and adoption gaps, which countries
-   appear to have the greatest digital infrastructure needs?
+### Analytical Approach
 
-   ## Refined Research Questions — Experiment B
+- Analyze 25 countries between 2018 and 2024.
+- Integrate ITU telecommunications indicators with World Bank data.
+- Compare Multiple Linear Regression, Ridge Regression, and Random Forest
+  Regression against a baseline model.
+- Evaluate predictive performance using MAE, RMSE, and R².
+- Examine permutation feature importance and country-level prediction errors.
 
-Following Experiment A, the research focus has been narrowed to better understand the relationship between digital infrastructure availability and actual internet adoption. The original business questions remain relevant, but Experiment B will place greater emphasis on identifying and examining the gaps between network coverage and internet use.
+---
+
+## Experiment B — Infrastructure Availability and Internet Adoption
+
+Following Experiment A, the research focus shifted toward understanding
+the relationship between digital infrastructure availability and actual
+Internet adoption to better address the stakeholder's investment objectives.
 
 ### Primary Research Question
 
-How does the availability of digital infrastructure compare with actual internet adoption across countries, and where are the largest gaps between network coverage and use?
+How does the availability of digital infrastructure compare with actual
+Internet adoption across countries, and where are the largest gaps between
+network coverage and use?
 
 ### Supporting Research Questions
 
-1. Which countries have high LTE/WiMAX network coverage but comparatively low internet adoption?
-2. How do coverage-use gaps differ across countries, and what patterns emerge when examining electricity access and broadband subscriptions?
-3. What relationships can be identified between infrastructure availability and internet adoption, and what additional factors may require investigation?
+1. Which countries have high LTE coverage but comparatively low Internet
+   adoption?
+2. How do coverage-use gaps differ across countries and areas?
+3. How do electricity access and broadband subscriptions relate to Internet
+   adoption?
+4. What potential adoption barriers require further investigation?
+5. How can countries be grouped into investment profiles based on
+   infrastructure availability and Internet adoption?
 
-### Business Objective
+### Analytical Approach
 
-The goal is to help Jupiter's Justice distinguish between countries where network infrastructure is limited and countries where network coverage is available but internet adoption remains low. Understanding these differences can help identify where further investigation may be needed before making infrastructure investment decisions.
+- Expand the analysis beyond the original 25-country sample.
+- Examine 185 countries and areas using 2024 as the primary analytical year.
+- Calculate coverage-use gaps as LTE population coverage minus Internet
+  adoption, measured in percentage points.
+- Examine relationships between infrastructure indicators using Spearman
+  correlation.
+- Develop four rule-based investment profiles.
+- Explore reported household Internet access barriers where data are available.
 
-### Planned Analytical Approach
+## Organizational Application
 
-- Expand the dataset beyond the original 25 countries to include all countries with eligible data from the ITU and World Bank.
-- Conduct descriptive and exploratory analysis before additional predictive modeling.
-- Calculate the coverage-use gap using LTE/WiMAX coverage (%) minus internet users (%).
-- Examine how electricity access and broadband subscriptions relate to differences between coverage and adoption.
-- Investigate potential explanations for observed gaps while distinguishing statistical associations from proven causes.
+The findings from both experiments support the development of the Digital
+Infrastructure Investment Priority Framework.
 
-### Research Scope
+The framework is intended to help Jupiter's Justice:
 
-Experiment B will focus specifically on digital infrastructure availability and internet adoption. The analysis will not attempt to classify countries as AI-ready or not AI-ready. Instead, the objective is to better understand the infrastructure and adoption patterns that may affect countries' ability to benefit from emerging technologies.
+- Identify countries and areas requiring further investigation.
+- Distinguish between infrastructure availability and adoption challenges.
+- Develop country-specific investment assessments.
+- Support evidence-based discussions with local stakeholders.
+- Identify additional data needed before making investment decisions.
+
+The framework serves as an initial screening and decision-support tool,
+rather than an automated investment allocation system.
+
+Statistical associations and predictive importance do not establish
+causation or guarantee investment effectiveness.
