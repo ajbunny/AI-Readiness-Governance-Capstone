@@ -302,9 +302,6 @@ The framework should be supplemented with local stakeholder engagement, addition
 
 ```text
 ai-readiness-governance-capstone/
-│
-├── All_ITU_data/        # Original ITU data extracts
-│
 ├── data/
 │   ├── raw/            # Original source datasets
 │   ├── interim/        # Intermediate datasets
